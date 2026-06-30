@@ -1,0 +1,52 @@
+canonical_identifier: bkk:krp/KR5g0099/v1
+canonical_location: https://kanripo.org/bkk/KR5g0099/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 太上洞神洞淵神咒治病口章
+  identifiers:
+    alt_id:
+    - DZ1290
+  date: '2015-08-29 02:54:08.867496'
+  source:
+    repository: kanripo
+    path: KR5g0099
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  base_edition: HFL
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: SJB
+assets:
+  parts:
+  - {seq: 0, filename: KR5g0099_000.yaml, hash: 'sha256:b757057073d585e93768c3b2a67856b6f874f2294c1ee65c3067d3107a7209b1'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5g0099_000.markers.yaml, hash: 'sha256:046f9476c191ef55d3c1313eb7af57f982c79fec7f7164564c9c634e99d74722'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5g0099_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 10480
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:eec53931954a8d3216aff2faa8415716bcae20bfad6d69c4727f1f15b0f98db4
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
